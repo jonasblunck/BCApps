@@ -2,31 +2,37 @@
   {
     "codeunitId": 139709,
     "codeunitName": "Sales Invoices E2E",
-    "method": "TestCreateInvoiceThroughPageAndAPI"
+    "method": "TestCreateInvoiceThroughPageAndAPI",
+    "scope": "BCApps"
   },
   {
     "codeunitId": 139711,
     "codeunitName": "APIV1 - Sales Orders E2E",
-    "method": "TestCreateOrderThroughPageAndAPI"
+    "method": "TestCreateOrderThroughPageAndAPI",
+    "scope": "BCApps"
   },
   {
     "codeunitId": 139723,
     "codeunitName": "APIV1 - Sales Quotes E2E",
-    "method": "TestCreateQuoteThroughPageAndAPI"
+    "method": "TestCreateQuoteThroughPageAndAPI",
+    "scope": "BCApps"
   },
   {
     "codeunitId": 139728,
     "codeunitName": "APIV1 - Sales Credit Memos E2E",
-    "method": "TestCreateCreditMemoThroughPageAndAPI"
+    "method": "TestCreateCreditMemoThroughPageAndAPI",
+    "scope": "BCApps"
   },
   {
     "codeunitId": 139729,
     "codeunitName": "APIV1 - Purchase Invoices E2E",
-    "method": "TestPurchaseInvoiceWithPaymentDiscount"
+    "method": "TestPurchaseInvoiceWithPaymentDiscount",
+    "scope": "BCApps"
   },
   {
     "codeunitId": 139733,
     "codeunitName": "APIV1 - Attachments E2E",
-    "method": "TestCreateGLEntryAttachment"
+    "method": "TestCreateGLEntryAttachment",
+    "scope": "BCApps"
   }
 ]
